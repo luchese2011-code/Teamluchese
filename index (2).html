@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%274 -8 240 236%27%3E%3Crect x=%274%27 y=%27-8%27 width=%27240%27 height=%27236%27 fill=%27%230B0B0B%27/%3E%3Cpolygon points=%27120,0 126.6,14.2 36.3,208 224.4,208 230,220 17.5,220%27 fill=%27%23C9A55C%27/%3E%3Cpolygon points=%27125.9,44 193.9,190 180.7,190 125.9,72.3 71.1,190 57.9,190%27 fill=%27%23F3EEE4%27/%3E%3C/svg%3E">
+<meta name="description" content="Antony Luchese · Personal Trainer. Consultoria online e personal presencial.">
+<meta name="theme-color" content="#0B0B0B">
+<title>Antony Luchese · Personal Trainer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sóbrio, confiante, premium — poucas palavras, muito ar
+   IDEA: um cartão de visita de luxo que se abre em página
+   PICTURE: o monograma AL grande, em ouro sobre preto, com um brilho suave
+   COLOUR and TYPE: preto #0B0B0B, marfim #F3EEE4, ouro champanhe #C9A55C; Cormorant Garamond + Montserrat
+   LAYOUT: coluna única de celular (máx. 520px), blocos que descem: links, consultoria, planos, presencial */
+:root{color-scheme:dark;--bg:#0B0B0B;--card:#141414;--line:#2a2721;--ink:#F3EEE4;--muted:#B5AC9C;--gold:#C9A55C;--gold2:#E2C88B}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Montserrat',system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:520px;margin:0 auto;padding:0 20px}
+.serif{font-family:'Cormorant Garamond',Georgia,serif}
+
+.hero{position:relative;text-align:center;padding:56px 0 36px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% -30% auto;height:420px;background:radial-gradient(closest-side,rgba(201,165,92,.18),transparent);pointer-events:none}
+.mark{position:relative;width:132px;height:130px;margin:0 auto 26px;display:block;animation:rise 1s ease-out both}
+.name{position:relative;margin:0;font-weight:500;font-size:clamp(32px,9vw,42px);line-height:1.05;letter-spacing:.16em;padding-left:.16em}
+.role{position:relative;display:flex;align-items:center;justify-content:center;gap:14px;margin-top:14px;color:var(--gold);font-size:12px;font-weight:500;letter-spacing:.38em;padding-left:.38em}
+.role::before,.role::after{content:"";width:36px;height:1px;background:var(--gold);flex:none}
+.tag{position:relative;margin:22px auto 0;max-width:30ch;color:var(--muted);font-size:16px;text-wrap:balance}
+
+.cta{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:14px 22px;border-radius:14px;background:linear-gradient(135deg,var(--gold2),var(--gold) 55%,#A8823A);color:#0B0B0B;font-weight:600;font-size:16px;letter-spacing:.02em;box-shadow:0 10px 30px -12px rgba(201,165,92,.6);transition:transform .2s}
+.cta:hover{transform:translateY(-2px)}
+.cta:focus-visible,.link:focus-visible,.plan a:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.cta svg{width:20px;height:20px;flex:none}
+
+.links{display:grid;gap:12px;margin:28px 0 8px}
+.link{display:flex;align-items:center;gap:14px;min-height:60px;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);transition:border-color .2s,transform .2s}
+.link:hover{border-color:var(--gold);transform:translateY(-1px)}
+.ic{width:38px;height:38px;flex:none;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold)}
+.ic svg{width:18px;height:18px}
+.link b{display:block;font-weight:600;font-size:15px}
+.link span{display:block;color:var(--muted);font-size:13px}
+.link .go{margin-left:auto;color:var(--gold);flex:none}
+
+section{padding:48px 0 8px}
+h2{margin:0 0 8px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:34px;line-height:1.05;text-wrap:balance}
+.lead{margin:0 0 24px;color:var(--muted)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0;border-left:1px solid var(--line);margin-left:8px}
+.steps li{position:relative;padding:0 0 22px 26px}
+.steps li::before{content:"";position:absolute;left:-6px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:1.5px solid var(--gold)}
+.steps b{display:block;font-size:16px;font-weight:600}
+.steps span{color:var(--muted);font-size:15px}
+
+.direct{display:flex;gap:14px;align-items:flex-start;margin:4px 0 14px;padding:16px;border-radius:14px;border:1px solid var(--gold);background:linear-gradient(160deg,#1b1810,#121212 70%)}
+.direct p{margin:0;font-size:15px;color:var(--muted)}
+.direct b{color:var(--ink);font-weight:600}
+.inc{margin-top:6px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.inc summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:12px 16px;color:var(--gold2);font-weight:600;font-size:15px;border-radius:14px}
+.inc summary::-webkit-details-marker{display:none}
+.inc summary::after{content:"+";font-size:22px;font-weight:400;color:var(--gold);transition:transform .2s}
+.inc[open] summary::after{transform:rotate(45deg)}
+.inc summary:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.inc-body{padding:4px 16px 16px}
+.inc h4{margin:14px 0 6px;color:var(--gold);font-size:13px;font-weight:600}
+.inc ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.inc li{position:relative;padding-left:26px;font-size:15px}
+.inc li::before{content:"";position:absolute;left:2px;top:6px;width:10px;height:5px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
+.plans{display:grid;gap:12px}
+.plan{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:14px;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.plan h3{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:26px;line-height:1.1}
+.plan p{margin:2px 0 0;color:var(--muted);font-size:14px}
+.plan a{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;border-radius:12px;border:1px solid var(--gold);color:var(--gold2);font-weight:600;font-size:14px;white-space:nowrap;transition:background .2s,color .2s}
+.plan a:hover{background:var(--gold);color:#0B0B0B}
+
+.feature{position:relative;overflow:hidden;padding:26px 22px;border-radius:18px;border:1px solid var(--gold);background:linear-gradient(160deg,#1b1810,#0f0f0f 60%)}
+.feature .kicker{color:var(--gold);font-size:13px;font-weight:600}
+.feature h2{margin-top:4px}
+.feature .bg{position:absolute;right:-30px;bottom:-30px;width:170px;opacity:.12}
+
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.chip{padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-weight:500;font-size:14px}
+
+footer{padding:56px 0 40px;text-align:center;color:var(--muted);font-size:13px}
+footer svg{width:34px;height:34px;display:block;margin:0 auto 12px}
+footer p{margin:4px 0}
+
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media (max-width:340px){.plan{grid-template-columns:1fr}}
+@media (max-width:380px){.role{letter-spacing:.26em;gap:10px}.role::before,.role::after{width:22px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<linearGradient id="ouro" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#E9D49C"/><stop offset=".45" stop-color="#C29A4B"/><stop offset=".7" stop-color="#E2C88B"/><stop offset="1" stop-color="#9E7A34"/>
+</linearGradient>
+<symbol id="al" viewBox="4 -8 240 236">
+<polygon points="120,0 126.6,14.2 36.3,208 224.4,208 230,220 17.5,220" fill="url(#ouro)"/>
+<polygon points="125.9,44 193.9,190 180.7,190 125.9,72.3 71.1,190 57.9,190" fill="#F3EEE4"/>
+</symbol>
+<symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+</defs>
+</svg>
+
+<div class="wrap">
+<header class="hero">
+<svg class="mark" role="img" aria-label="Monograma AL"><use href="#al"/></svg>
+<h1 class="name serif">ANTONY LUCHESE</h1>
+<div class="role">PERSONAL TRAINER</div>
+<p class="tag">Traçamos seu objetivo e o transformamos em resultado.</p>
+</header>
+
+<a class="cta" data-msg="Olá Antony! Vim pelo Instagram e quero saber mais sobre a consultoria online." href="https://wa.me/5551980280434">
+<svg aria-hidden="true"><use href="#wa"/></svg>Quero minha consultoria
+</a>
+
+<nav class="links" aria-label="Links">
+<a class="link" href="#consultoria">
+<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>
+<div><b>Consultoria online</b><span>Treino feito para você, onde estiver</span></div>
+<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+<a class="link" href="#evolution">
+<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>
+<div><b>AL Evolution 90D</b><span>Programa de 90 dias</span></div>
+<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+<a class="link" href="#presencial">
+<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12"/></svg></span>
+<div><b>Personal presencial</b><span>De 1x a 5x por semana</span></div>
+<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+<a class="link" href="https://www.instagram.com/antonyluchese_/">
+<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></span>
+<div><b>Instagram</b><span>@antonyluchese_</span></div>
+<svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+</nav>
+
+<section id="consultoria">
+<h2>Consultoria online</h2>
+<p class="lead">Acompanhar de perto a sua evolução para você alcançar resultados de forma mais eficiente.</p>
+<ol class="steps">
+<li><b>Avaliação inicial completa</b><span>Anamnese, metas claras e a estratégia da sua evolução.</span></li>
+<li><b>Treino 100% personalizado</b><span>No app, com vídeos dos exercícios e registro da sua evolução.</span></li>
+<li><b>Acompanhamento toda semana</b><span>Check-in semanal e 1 ligação por semana para alinhar a estratégia.</span></li>
+<li><b>Suporte direto no WhatsApp</b><span>Dúvidas resolvidas comigo, sem esperar.</span></li>
+</ol>
+<div class="direct">
+<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span>
+<p><b>Você fala direto comigo.</b> Não é um sistema automático nem uma equipe de suporte: quem monta seu treino, acompanha sua evolução e responde suas mensagens sou eu.</p>
+</div>
+<details class="inc">
+<summary>Ver tudo que está incluso</summary>
+<div class="inc-body">
+<h4>Início</h4>
+<ul><li>Avaliação inicial completa (anamnese)</li><li>Definição de metas claras e estratégia de evolução</li></ul>
+<h4>Treino</h4>
+<ul><li>Treino 100% personalizado</li><li>Acesso ao app: vídeos, treinos e evolução</li><li>Ajustes constantes no treino</li><li>Atualização estratégica do treino sempre que necessário</li></ul>
+<h4>Acompanhamento</h4>
+<ul><li>Check-in semanal de acompanhamento</li><li>1 ligação por semana para avaliar a evolução e alinhar estratégias</li><li>Análise de evolução e progresso</li></ul>
+<h4>Suporte</h4>
+<ul><li>Suporte direto via WhatsApp para tirar dúvidas</li></ul>
+</div>
+</details>
+</section>
+
+<section id="planos" aria-label="Planos de consultoria">
+<h2>Planos</h2>
+<p class="lead">Escolha o tempo de acompanhamento. Valores enviados pelo WhatsApp.</p>
+<div class="plans">
+<div class="plan"><div><h3>Mensal</h3><p>Para começar agora</p></div><a data-msg="Olá Antony! Quero saber o valor do plano Mensal da consultoria online." href="https://wa.me/5551980280434">Consultar valor</a></div>
+<div class="plan"><div><h3>Trimestral</h3><p>Tempo para ver a evolução</p></div><a data-msg="Olá Antony! Quero saber o valor do plano Trimestral da consultoria online." href="https://wa.me/5551980280434">Consultar valor</a></div>
+<div class="plan"><div><h3>Semestral</h3><p>Compromisso com a transformação</p></div><a data-msg="Olá Antony! Quero saber o valor do plano Semestral da consultoria online." href="https://wa.me/5551980280434">Consultar valor</a></div>
+</div>
+</section>
+
+<section id="evolution">
+<div class="feature">
+<svg class="bg" viewBox="4 -8 240 236" aria-hidden="true"><use href="#al"/></svg>
+<div class="kicker">Programa</div>
+<h2>AL Evolution 90D</h2>
+<p class="lead">90 dias com foco total no seu objetivo.</p>
+<a class="cta" data-msg="Olá Antony! Quero saber mais sobre o AL Evolution 90D." href="https://wa.me/5551980280434"><svg aria-hidden="true"><use href="#wa"/></svg>Quero participar</a>
+</div>
+</section>
+
+<section id="presencial">
+<h2>Personal presencial</h2>
+<p class="lead">Treino acompanhado de perto, com a frequência que cabe na sua semana.</p>
+<div class="chips"><span class="chip">1x por semana</span><span class="chip">2x por semana</span><span class="chip">3x por semana</span><span class="chip">4x por semana</span><span class="chip">5x por semana</span></div>
+<a class="cta" data-msg="Olá Antony! Quero saber os horários disponíveis para o personal presencial." href="https://wa.me/5551980280434"><svg aria-hidden="true"><use href="#wa"/></svg>Ver horários disponíveis</a>
+</section>
+
+<footer>
+<svg viewBox="4 -8 240 236" aria-hidden="true"><use href="#al"/></svg>
+<p>WhatsApp (51) 98028-0434</p>
+<p>@antonyluchese_</p>
+</footer>
+</div>
+
+<script>
+{
+  const base = 'https://wa.me/5551980280434?text=';
+  document.querySelectorAll('a[data-msg]').forEach(a => {
+    a.href = base + encodeURIComponent(a.dataset.msg);
+    a.target = '_blank';
+    a.rel = 'noopener';
+  });
+  document.querySelectorAll('a[href^="https://www.instagram"]').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
+}
+</script>
+</body>
+</html>
